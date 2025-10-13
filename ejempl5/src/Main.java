@@ -7,8 +7,8 @@ public class Main
         *  comentario  1
         * comentario 2*/
 
-        System.out.println("Este es mi primer programa en java");
-        System.out.println("Este es mi segundo programa en java");
+        System.out.println("Este es mi primer programa en java\n");
+        System.out.println("Este es mi segundo programa en java\n");
 
 
 
